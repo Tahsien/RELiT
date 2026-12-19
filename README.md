@@ -1,5 +1,7 @@
 # RELiT: reliable imputation of missing modalities with calibrated prediction intervals
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25428820.svg)](https://doi.org/10.5281/zenodo.25428820)
+
 Code for the manuscript *"Reliable imputation of missing modalities in multimodal Alzheimer's disease data using calibrated prediction intervals"* (revised version, December 2026).
 
 RELiT imputes missing modalities in multimodal biomarker data with nuclear-norm low-rank completion (soft-impute, with diagnosis as an always-observed covariate), and attaches to every imputed value a prediction interval calibrated within modality-by-diagnosis groups. Calibration values are created by hiding observed blocks that follow the missingness patterns present in the data, cross-fitted over participant folds. Intervals of groups with too few calibration values receive a fallback quantile and are flagged. Coverage is evaluated empirically; no formal coverage guarantee is claimed.
@@ -47,4 +49,6 @@ Evaluation seeds are 103, 107, 109, 113, 127, 131, 137, 139, 149 and 151 (ten pe
 
 ## Citation
 
-If you use this code, please cite the manuscript (citation details will be added on publication).
+If you use this code, please cite the manuscript (citation details will be added on publication) and the archived code:
+
+Al-Omairi L, Al-Quraishi T, Albahri OS, Nowrozy R, Alrikaby Z, Hussien NA, Abawajy J. *RELiT: reliable imputation of missing modalities in multimodal Alzheimer's disease data using calibrated prediction intervals (code)*, version 1.0.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.25428820
