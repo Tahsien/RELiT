@@ -1,0 +1,14 @@
+# ADNI data and anything derived from it must never be committed (ADNI Data Use Agreement)
+data_private/
+results_private/
+analysis*/
+*.npz
+*.csv
+*.rda
+*.tar.gz
+ADNIMERGE2*/
+# UCI data is downloaded separately
+data_uci/
+__pycache__/
+*.pyc
+*.log
