@@ -3,14 +3,41 @@
   "upload_type": "software",
   "description": "Code for the manuscript 'Reliable imputation of missing modalities in multimodal Alzheimer's disease data using calibrated prediction intervals'. RELiT imputes missing modalities by nuclear-norm low-rank completion and attaches to every imputed value a prediction interval calibrated within modality-by-diagnosis groups, using pattern-matched, cross-fitted calibration. No ADNI data are included; ADNI data are available on application at https://adni.loni.usc.edu.",
   "creators": [
-    {"name": "Al-Omairi, Lamyaa", "affiliation": "Melbourne Institute of Technology"},
-    {"name": "Al-Quraishi, Tahsien", "affiliation": "Melbourne Institute of Technology"},
-    {"name": "Albahri, O. S.", "affiliation": "Federation University Australia"},
-    {"name": "Nowrozy, Raza", "affiliation": "Melbourne Institute of Technology"},
-    {"name": "Alrikaby, Zenab", "affiliation": "Melbourne Institute of Technology"},
-    {"name": "Hussien, Naseer Ali", "affiliation": "Al-Ayen Iraqi University"},
-    {"name": "Abawajy, Jemal", "affiliation": "Deakin University"}
+    {
+      "name": "Al-Omairi, Lamyaa",
+      "affiliation": "Melbourne Institute of Technology"
+    },
+    {
+      "name": "Al-Quraishi, Tahsien",
+      "affiliation": "Melbourne Institute of Technology"
+    },
+    {
+      "name": "Albahri, O. S.",
+      "affiliation": "Federation University Australia"
+    },
+    {
+      "name": "Nowrozy, Raza",
+      "affiliation": "Melbourne Institute of Technology"
+    },
+    {
+      "name": "Alrikaby, Zenab",
+      "affiliation": "Melbourne Institute of Technology"
+    },
+    {
+      "name": "Hussien, Naseer Ali",
+      "affiliation": "Al-Ayen Iraqi University"
+    },
+    {
+      "name": "Abawajy, Jemal",
+      "affiliation": "Deakin University"
+    }
   ],
-  "license": "MIT",
-  "keywords": ["Alzheimer's disease", "missing data imputation", "conformal prediction", "uncertainty quantification", "multimodal data", "ADNI"]
+  "keywords": [
+    "Alzheimer's disease",
+    "missing data imputation",
+    "conformal prediction",
+    "uncertainty quantification",
+    "multimodal data",
+    "ADNI"
+  ]
 }
